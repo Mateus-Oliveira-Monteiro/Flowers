@@ -1,13 +1,10 @@
 #include <ESP8266WiFi.h>
 #include <Firebase_ESP_Client.h>
 
-// ==== CONFIGURAÇÃO WI-FI ====
-#define WIFI_SSID "WIFI_SSID_REMOVIDO"
-#define WIFI_PASSWORD "WIFI_PASSWORD_REMOVIDO"
-
-// ==== CONFIGURAÇÃO FIREBASE ====
-#define DATABASE_SECRET "DATABASE_SECRET_REMOVIDO"
-#define DATABASE_URL "umidade-solo-default-rtdb.firebaseio.com"
+// ==== CREDENCIAIS ====
+// WIFI_SSID, WIFI_PASSWORD, DATABASE_URL e DATABASE_SECRET ficam em secrets.h
+// (copie secrets.example.h para secrets.h e preencha; secrets.h não vai para o Git)
+#include "secrets.h"
 
 FirebaseData fbdoStream; // Objeto exclusivo para o Stream instantâneo
 FirebaseData fbdoData;   // Objeto para envio dos dados do sensor

@@ -50,3 +50,7 @@ app.*.map.json
 .env.development
 .env.test
 .env.production
+
+# Credenciais do firmware
+firmware/**/secrets.h
+.env
